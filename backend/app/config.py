@@ -13,11 +13,11 @@ class Settings:
     LLM_MODEL: str = os.getenv("LLM_MODEL", "llama-3.3-70b-versatile")
     
     CORS_ORIGINS: list = [
-        "http://localhost:3000",
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "chrome-extension://*",
-        "*"
-    ]
+    "http://localhost:3000",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://ai-phishing-detection-extension.vercel.app"
+]
+    
 
 settings = Settings()
